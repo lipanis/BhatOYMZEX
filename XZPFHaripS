@@ -1,0 +1,22 @@
+import random
+
+def generate_random_list():
+    lst = []
+    for i in range(10):
+        lst.append(random.randint(1, 100))
+    return lst
+
+random_list = generate_random_list()
+print(random_list)
+
+total = sum(random_list)
+print("Total sum: ", total)
+
+max_num = max(random_list)
+print("Max number: ", max_num)
+
+min_num = min(random_list)
+print("Min number: ", min_num)
+
+average = total / len(random_list)
+print("Average: ", average)
